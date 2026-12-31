@@ -1,9 +1,7 @@
 <h1 align="center">波音 737-800 驾驶舱仪表三维仿真系统</h1>
 <p align="center"><b>Boeing 737-800 Cockpit Instrument 3D Simulation System</b></p>
-<p align="center">南昌航空大学 · 软件学院 · 凌云班 · 拼好机组 </p>
 
 <p align="center">
-  <img src="images/image3.png" height="30" alt="凌云班">
   <img src="https://img.shields.io/badge/Unity-2022.3_LTS-222222?style=flat-square&logo=unity&logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/X--Plane-11-0066CC?style=flat-square" alt="X-Plane">
   <img src="https://img.shields.io/badge/C%23-10.0-239129?style=flat-square&logo=csharp&logoColor=white" alt="C#">
@@ -19,7 +17,7 @@
 
 ## 项目简介
 
-本项目是南昌航空大学软件学院凌云班大二年级的航空仪表仿真项目，采用 **Unity 2022.3 LTS** 作为 3D 渲染和交互平台，通过 UDP 协议与 **X-Plane 11** 飞行模拟软件实时通信，实现完整的波音 737-800 驾驶舱仿真。
+本项目是航空仪表仿真项目，采用 **Unity 2022.3 LTS** 作为 3D 渲染和交互平台，通过 UDP 协议与 **X-Plane 11** 飞行模拟软件实时通信，实现完整的波音 737-800 驾驶舱仿真。
 
 ### 项目背景
 
